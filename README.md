@@ -2,7 +2,7 @@
 
 ## NEON DISTRICT — Night Shift
 
-A complete 3D open-city action RPG in a single page. Three ghost packages, three enterable safehouses, drivable cars, respawning bounty enemies, and a full weapon/upgrade armory.
+A complete 3D open-city action RPG in a single page. Run a three-contract story arc through a neon city with three enterable safehouses, drivable cars, respawning bounty enemies, an escalating wanted response, a full weapon/upgrade armory, hit markers, bounty kill feed, health drops, and a shift-complete ending with free-roam continuation.
 
 **Run locally:** `python3 -m http.server 3000` then open <http://localhost:3000>.
 
