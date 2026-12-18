@@ -8,6 +8,8 @@ A complete 3D open-city action RPG in a single page. Run a three-contract story 
 
 **Desktop controls:** WASD move · mouse look/aim · click fire · Shift sprint · Space dash · E drive/enter/use · B armory · 1–4 swap owned weapons.
 
+**Mobile controls:** left stick moves and drives vehicles, drag the right side to look, FIRE auto-targets nearby bounties, USE/E interacts and exits vehicles, DASH sprints/dashes (switches to BRAKE while driving), and SHOP opens the armory.
+
 **Purchase or upgrade:** press **B** (or click the green **ARMORY & GEAR** button) at any time. On phones/tablets use the **SHOP** button. Click any green purchase button; weapons equip immediately and upgrades stack. Safehouse interiors also contain an armory terminal.
 
 Three.js r160 is vendored in `vendor/three.module.js` (MIT, license header preserved).
