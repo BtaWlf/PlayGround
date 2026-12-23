@@ -1806,6 +1806,7 @@ function updateCamera(dt) {
     for (let s = 1; s <= 14; s++) { const t = s / 14; if (blockedAt(tx + shx + (px - tx - shx) * t, tz + shz + (pz - tz - shz) * t, .18)) { allowed = (s - 1) / 14; break; } }
     if (allowed < 1) { px = tx + shx + (px - tx - shx) * allowed; pz = tz + shz + (pz - tz - shz) * allowed; }
   }
+  cameraShake = cameraShake > .002 ? cameraShake * Math.exp(-12 * dt) : 0;
   const k = 1 - Math.exp(-14 * dt);
   camera.position.x = lerp(camera.position.x, px, k); camera.position.y = lerp(camera.position.y, py, k); camera.position.z = lerp(camera.position.z, pz, k);
   if (cameraShake > .001) { camera.position.x += (Math.random() - .5) * cameraShake; camera.position.y += (Math.random() - .5) * cameraShake * .7; camera.position.z += (Math.random() - .5) * cameraShake; }
